@@ -12,7 +12,7 @@
 // HARDWARE
 // =====================================================
 
-#define DATA_PIN 23
+#define DATA_PIN 18
 #define NUM_LEDS 90
 #define LED_TYPE WS2812B
 #define COLOR_ORDER GRB
